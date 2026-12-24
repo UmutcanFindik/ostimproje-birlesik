@@ -1,0 +1,9 @@
+split,kirilim,grup,n,n_tum
+test,genel,aligned,2619,
+test,genel,tum_ok,3258,
+test,age_group,20-35,1270,1439.0
+test,age_group,36-50,473,565.0
+test,age_group,0-12,321,458.0
+test,age_group,51-65,283,409.0
+test,age_group,66+,136,227.0
+test,age_group,13-19,136,160.0

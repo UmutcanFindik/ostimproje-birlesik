@@ -1,0 +1,17 @@
+{
+  "system": {
+    "cpu": "arm",
+    "cores_physical": 12,
+    "cores_logical": 12,
+    "ram_gb": 24.0,
+    "os": "macOS-15.1-arm64-arm-64bit-Mach-O",
+    "python": "3.13.1",
+    "opencv": "5.1.0"
+  },
+  "train_seconds": 6.370599833000597,
+  "peak_ram_mb": 3829.4375,
+  "n_train": 12310,
+  "features": "hoglbp",
+  "clahe": false,
+  "params": "svr-rbf C=10.0"
+}

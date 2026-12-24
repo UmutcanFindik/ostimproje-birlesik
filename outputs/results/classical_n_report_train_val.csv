@@ -1,0 +1,15 @@
+split,kirilim,grup,n
+train,genel,hepsi,12310
+train,age_group,20-35,5902
+train,age_group,36-50,2225
+train,age_group,0-12,1544
+train,age_group,51-65,1401
+train,age_group,13-19,655
+train,age_group,66+,583
+val,genel,hepsi,2638
+val,age_group,20-35,1265
+val,age_group,36-50,470
+val,age_group,0-12,337
+val,age_group,51-65,292
+val,age_group,13-19,141
+val,age_group,66+,133
