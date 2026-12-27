@@ -1,0 +1,6 @@
+streamlit>=1.35
+# The repository's existing requirements.txt supplies numpy, opencv, joblib,
+# scikit-image, and scikit-learn for the classical adapter.
+# Optional backends: deepface
+# Landmark module uses the legacy solutions.face_mesh API. On Python 3.12 only:
+#   python -m pip install mediapipe==0.10.21

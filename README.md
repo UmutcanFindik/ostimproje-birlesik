@@ -323,3 +323,17 @@ Klasik makine öğrenmesi deneyleri sonucunda aşağıdaki çıktılar oluşturu
 Deneyler sonucunda SVM, cinsiyet sınıflandırması ve yaş tahmini görevlerinde Random Forest modelinden daha başarılı olmuştur. Yüz hizalamanın performans üzerinde önemli etkisi olduğu görülmüştür. Ayrıca yaş tahminindeki hata, yaş gruplarına göre değişiklik göstermiş ve ileri yaş grubunda artmıştır.
 
 Bu çalışmada ırk bilgisi model özelliği, hedef değişken veya model seçim ölçütü olarak kullanılmamıştır.
+
+## 10. Birleştirilmiş depo ve Streamlit arayüzü
+
+Bu depo, `ardaatila/ostimproje` veri hattı ve deney çıktıları ile `sevvlerdgn/ostimproje` klasik model kodu ve modellerini bir araya getirir. Kaynak depolardaki katkı ve atıflar korunmuştur. Streamlit arayüzü ve model adaptörleri bu birleştirilmiş sürüme eklenmiştir.
+
+Sanal ortam etkinleştirildikten sonra arayüzü başlat:
+
+```powershell
+python -m pip install -r requirements.txt
+python -m pip install -r requirements-app.txt
+python -m streamlit run app.py
+```
+
+`models/classical/` içindeki hazır klasik modeller HOG/LBP ile yaş ve cinsiyet tahmini sağlar. İsteğe bağlı DeepFace ve MediaPipe bağımlılıklarının kurulumu `requirements-app.txt` ve `src/landmarks.py` içinde açıklanmıştır. DeepFace ağırlıkları ilk çalıştırmada kullanıcı önbelleğine indirilir.
