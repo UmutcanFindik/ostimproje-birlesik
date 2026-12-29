@@ -333,7 +333,9 @@ Sanal ortam etkinleştirildikten sonra arayüzü başlat:
 ```powershell
 python -m pip install -r requirements.txt
 python -m pip install -r requirements-app.txt
-python -m streamlit run app.py
+python -m streamlit run app.py --server.address 127.0.0.1
 ```
+
+Arayüz varsayılan olarak yalnızca bu bilgisayardan erişilebilir. Başka cihazlara açmak için sunucu adresini değiştirmeden önce ağ erişimini ayrıca güvenli biçimde yapılandırın.
 
 `models/classical/` içindeki hazır klasik modeller HOG/LBP ile yaş ve cinsiyet tahmini sağlar. İsteğe bağlı DeepFace ve MediaPipe bağımlılıklarının kurulumu `requirements-app.txt` ve `src/landmarks.py` içinde açıklanmıştır. DeepFace ağırlıkları ilk çalıştırmada kullanıcı önbelleğine indirilir.

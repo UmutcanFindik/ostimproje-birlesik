@@ -101,7 +101,10 @@ def robustness_variants(rgb: np.ndarray):
     yield "Orijinal", rgb.copy()
     for name, alpha, beta in (("Karanlık", 1.0, -45), ("Parlak", 1.0, 45),
                               ("Düşük kontrast", .65, 35)):
-        out = cv2.convertScaleAbs(bgr, alpha=alpha, beta=beta)
+        # convertScaleAbs takes the absolute value, which turns dark pixels
+        # back into bright pixels after a negative brightness offset.
+        adjusted = bgr.astype(np.float32) * alpha + beta
+        out = np.clip(np.rint(adjusted), 0, 255).astype(np.uint8)
         yield name, cv2.cvtColor(out, cv2.COLOR_BGR2RGB)
     blurred = cv2.GaussianBlur(bgr, (9, 9), 2.0)
     yield "Bulanık", cv2.cvtColor(blurred, cv2.COLOR_BGR2RGB)

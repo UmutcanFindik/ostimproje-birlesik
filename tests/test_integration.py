@@ -25,6 +25,11 @@ class IntegrationTests(unittest.TestCase):
             self.assertEqual(variant.shape, image.shape)
             self.assertEqual(variant.dtype, np.uint8)
 
+    def test_dark_variant_clips_low_pixels_instead_of_reflecting_them(self):
+        image = np.full((16, 16, 3), 20, dtype=np.uint8)
+        variants = dict(robustness_variants(image))
+        self.assertTrue(np.all(variants["Karanlık"] == 0))
+
 
 if __name__ == "__main__":
     unittest.main()
