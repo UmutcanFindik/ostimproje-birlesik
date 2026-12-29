@@ -71,7 +71,7 @@ class FacePipeline:
         try:
             from src.classical.predict import predict_classical
         except ImportError as exc:
-            raise RuntimeError("src/classical/predict.py bulunamadı; bu dosyayı depo köküne kopyalayın.") from exc
+            raise RuntimeError("Klasik model modülü bulunamadı; depo dosyalarının eksiksiz yüklendiğini ve src/classical/predict.py dosyasının mevcut olduğunu kontrol edin.") from exc
         return predict_classical(rgb192)
 
     @staticmethod

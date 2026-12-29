@@ -1,6 +1,6 @@
 """Streamlit demo for the ostimproje face-analysis repository.
 
-Run from the repository root after copying this folder's files into it:
+Run from the repository root:
     python -m streamlit run app.py --server.address 127.0.0.1
 """
 from __future__ import annotations

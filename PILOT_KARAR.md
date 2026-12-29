@@ -1,6 +1,3 @@
-Aşağıdaki bloğun sağ üst köşesindeki **Kopyala** simgesine tıklayıp doğrudan `PILOT_KARAR.md` dosyanın içine yapıştırabilirsin:
-
-
 # PILOT_KARAR.md — Pilot Test ve Parametre Seçim Kararı
 
 ## 1. Seçilen DET Değerleri ve Gerekçe
