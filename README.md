@@ -4,7 +4,7 @@
 Bu depo (`ostimproje`), **UTKFace (In-the-Wild)** veri kümesi için yeniden üretilebilir ön işleme hattını, tabakalı veri ayrımını (`train/val/test`), ortak veri yükleyiciyi, şablon/maske varlıklarını, klasik görüntü işleme ablasyon deneylerini (`6a`, `6b`, `Protokol B`), doğal ışık katmanlarını ve çoklu işlem ölçekleme ölçümlerini içerir.
 
 - **Sürüm / Etiketler:** `v1.0-data` (hat, ayrım, loader, önbellek, `test_robust`) · `v1.1-data` (şablonlar ve dondurulmuş hat)
-- **Hazırlayan:** Arda Atila
+- **Hazırlayan:** [UmutcanFindik](https://github.com/UmutcanFindik)
 
 ---
 
